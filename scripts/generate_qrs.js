@@ -666,7 +666,7 @@ const employees = [
   },
   {
     "employee_id": "SKY065",
-    "name": "S.Divyadharshini",
+    "name": "Divyadharshini S",
     "email": "",
     "role": "Cloud Computing",
     "duration": "1 Month",

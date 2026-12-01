@@ -13,7 +13,7 @@ os.chdir(BASE_DIR)
 
 emp = {
     "employee_id": "SKY065",
-    "name": "S.Divyadharshini",
+    "name": "Divyadharshini S",
     "email": "",
     "role": "Cloud Computing",
     "duration": "1 Month",
@@ -636,3 +636,4 @@ print(f"Rebuilt {zip_path} ({os.path.getsize(zip_path)} bytes)")
 # 9. Regenerate sitemap.xml
 subprocess.run(["python", "scripts/generate_sitemap.py"], check=True)
 print("Done!")
+
