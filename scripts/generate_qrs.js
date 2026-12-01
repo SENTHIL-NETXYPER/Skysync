@@ -663,6 +663,17 @@ const employees = [
     "issue_date": "2026-01-11",
     "cert_code": "TR03-INT1",
     "is_intern": true
+  },
+  {
+    "employee_id": "SKY065",
+    "name": "S.Divyadharshini",
+    "email": "",
+    "role": "Cloud Computing",
+    "duration": "1 Month",
+    "start_date": "-",
+    "end_date": "-",
+    "issue_date": "-",
+    "cert_code": "SD65-K8VR"
   }
 ];
 
